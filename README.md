@@ -35,6 +35,6 @@ Các số liệu và artwork được **GitHub Actions tự động cập nhật
 
 `BUILD → MEASURE → AUTOMATE → REPEAT`
 
-<sub>⚙️ Hồ sơ tự vận hành · cập nhật 2026-12-05</sub>
+<sub>⚙️ Hồ sơ tự vận hành · cập nhật 2026-12-06</sub>
 
 </div>
